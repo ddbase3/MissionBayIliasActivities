@@ -59,3 +59,7 @@ Use the same call pattern for a native Command, after resolving its required par
 ## Tests
 
 `test/Resource/IliasActivitiesAgentToolTest.php` exercises the actual tool resource, configured wrapper, contract validation and program interpreter using an isolated Activity service double. It covers successful and empty searches, incomplete metadata, exception responses, schema rejection, all execution result types, program composition and unchanged ordinary Query/Command dispatch. The same test also runs `ActivityProgramExecutionScenario` through the actual MissionBay policy, execution, observation and resume stages using the existing MissionBay test fixtures (available in the MissionBay source checkout). It verifies approval, denial and a simulated native permission withdrawal after approval without replaying the earlier Query. `test/Ilias/IliasActivityServiceTest.php` exercises ranked metadata search using the nine-Activity live regression catalogue and the original multi-term queries, as well as native output conversion with the installed ILIAS Data API and mocked Activity, repository and UI factory. It requires the ILIAS 11 host classes on the test classpath. Real native authorization, persistent suspension and HITL in a live ILIAS installation require separate host integration tests.
+
+## Resource type labels
+
+The resource-type labels in `lang/AgentResourceTypes/` are provided for the shared MissionBay component preset administration. Resource IDs, configuration and behavior remain unchanged.

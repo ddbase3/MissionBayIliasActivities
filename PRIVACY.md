@@ -25,3 +25,7 @@ This plugin defines no independent database tables, persistent cache, or backgro
 ## Deployment verification gaps
 
 The repository alone does not prove compliance with GDPR, ePrivacy, or national privacy requirements. Before deployment, review the actual available ILIAS Activities, their authorization and data exposure, approval behavior for mutations, external model configuration, processor arrangements, logs, retention, deletion and cross-border transfers. Test permission withdrawal and direct tool invocation in the actual host environment.
+
+### Resource type labels
+
+The plugin supplies localized labels for its agent resource types to the existing MissionBay component preset administration. This changes presentation only and adds no personal data, processing, recipients, storage or transfer.
